@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="375.0" prefWidth="345.0" styleClass="window" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.groupa.wordle_game.GUIs.HomeGUI">
+   <children>
+      <VBox alignment="CENTER" layoutY="-1.0" prefHeight="375.0" prefWidth="350.0" spacing="20.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="-1.0">
+         <children>
+            <Label prefHeight="66.0" prefWidth="164.0" text="Wordle" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Century Schoolbook Bold" size="44.0" />
+               </font></Label>
+            <Button fx:id="startButton" mnemonicParsing="false" onAction="#startGame" styleClass="startButton" text="Start">
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin></Button>
+            <Button fx:id="qStartButton" mnemonicParsing="false" onAction="#startQGame" styleClass="startButton" text="Q Start" />
+            <Button fx:id="adminButton" mnemonicParsing="false" onAction="#startGame" styleClass="startButton" text="Admin" visible="false" />
+            <Button fx:id="testButton" alignment="CENTER" mnemonicParsing="false" onAction="#startGame" styleClass="startButton" text="Test" visible="false" />
+         </children>
+      </VBox>
+      <TextField fx:id="uidBox" onAction="#updateUser" promptText="UID" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" />
+   </children>
+</AnchorPane>

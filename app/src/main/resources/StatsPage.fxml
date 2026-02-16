@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.groupa.wordle_game.GUIs.StatsGUI">
+    <children>
+        <VBox alignment="CENTER" prefHeight="400.0" prefWidth="600.0">
+            <children>
+                <Label alignment="CENTER" text="Nerd." />
+                <Label text="Heres your stats..." />
+            <Label fx:id="commonWords" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" textAlignment="CENTER" />
+            <Label fx:id="wordFrequencies" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" textAlignment="CENTER" />
+            <Label fx:id="commonLetters" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" textAlignment="CENTER" />
+            <Label fx:id="letterFrequencies" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" textAlignment="CENTER" />
+            <Label fx:id="avgGuesses" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" textAlignment="CENTER" />
+            <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="200.0" prefWidth="100.0" />
+                <HBox alignment="TOP_CENTER" prefHeight="26.0" prefWidth="600.0">
+                    <children>
+                        <Button fx:id="againButton" mnemonicParsing="false" onAction="#playAgain" text="Again?" />
+                        <Button fx:id="quitButton" mnemonicParsing="false" onAction="#exit" text="Quit" />
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

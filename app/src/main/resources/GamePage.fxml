@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" styleClass="window" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.groupa.wordle_game.GUIs.GameGUI">
+   <children>
+      <VBox alignment="CENTER" cacheShape="false" focusTraversable="true" layoutY="25.0" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" onKeyPressed="#physKeyPressed" prefHeight="550.0" prefWidth="500.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0" AnchorPane.topAnchor="25.0">
+         <children>
+            <Label id="displayLabel" fx:id="testLabel" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" onKeyPressed="#physKeyPressed" onKeyTyped="#physKeyPressed" prefWidth="500.0" text="Wordle" textFill="WHITE" VBox.vgrow="ALWAYS">
+               <font>
+                  <Font name="Century Schoolbook Bold" size="44.0" />
+               </font>
+               <padding>
+                  <Insets top="10.0" />
+               </padding>
+            </Label>
+            <VBox cacheShape="false" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS">
+               <children>
+                  <HBox fx:id="letterRow1" alignment="CENTER" cacheShape="false" maxWidth="1.7976931348623157E308" spacing="3.0" VBox.vgrow="ALWAYS">
+                     <children>
+
+                     </children>
+                     <padding>
+                        <Insets top="4.0" />
+                     </padding>
+                  </HBox>
+                  <HBox fx:id="letterRow2" alignment="CENTER" cacheShape="false" maxWidth="1.7976931348623157E308" spacing="3.0" VBox.vgrow="ALWAYS">
+                     <padding>
+                        <Insets top="4.0" />
+                     </padding>
+                  </HBox>
+                  <HBox fx:id="letterRow3" alignment="CENTER" cacheShape="false" maxWidth="1.7976931348623157E308" spacing="3.0" VBox.vgrow="ALWAYS">
+                     <padding>
+                        <Insets top="4.0" />
+                     </padding>
+                  </HBox>
+                  <HBox fx:id="letterRow4" alignment="CENTER" cacheShape="false" maxWidth="1.7976931348623157E308" spacing="3.0" VBox.vgrow="ALWAYS">
+                     <padding>
+                        <Insets top="4.0" />
+                     </padding>
+                  </HBox>
+                  <HBox fx:id="letterRow5" alignment="CENTER" cacheShape="false" maxWidth="1.7976931348623157E308" spacing="3.0" VBox.vgrow="ALWAYS">
+                     <padding>
+                        <Insets top="4.0" />
+                     </padding>
+                  </HBox>
+                  <HBox fx:id="letterRow6" alignment="CENTER" cacheShape="false" maxWidth="1.7976931348623157E308" spacing="3.0" VBox.vgrow="ALWAYS">
+                     <padding>
+                        <Insets top="4.0" />
+                     </padding></HBox>
+               </children>
+            </VBox>
+            <VBox spacing="5.0" VBox.vgrow="ALWAYS">
+               <children>
+                  <HBox alignment="TOP_CENTER" spacing="3.0">
+                     <children>
+                        <Button fx:id="keyQ" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="Q" />
+                        <Button fx:id="keyW" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="W" />
+                        <Button fx:id="keyE" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="E" />
+                        <Button fx:id="keyR" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="R" />
+                        <Button fx:id="keyT" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="T" />
+                        <Button fx:id="keyY" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="Y" />
+                        <Button fx:id="keyU" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="U" />
+                        <Button fx:id="keyI" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="I" />
+                        <Button fx:id="keyO" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="O" />
+                        <Button fx:id="keyP" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="P" />
+                     </children>
+                     <padding>
+                        <Insets top="5.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="TOP_CENTER" spacing="3.0">
+                     <children>
+                        <Button fx:id="keyA" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="A" />
+                        <Button fx:id="keyS" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="S" />
+                        <Button fx:id="keyD" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="D" />
+                        <Button fx:id="keyF" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="F" />
+                        <Button fx:id="keyG" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="G" />
+                        <Button fx:id="keyH" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="H" />
+                        <Button fx:id="keyJ" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="J" />
+                        <Button fx:id="keyK" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="K">
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                        </Button>
+                        <Button fx:id="keyL" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="L" />
+                     </children>
+                     <padding>
+                        <Insets top="4.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="TOP_CENTER" spacing="3.0">
+                     <children>
+                        <Button fx:id="keyEnter" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="ENTER">
+                           <font>
+                              <Font size="9.0" />
+                           </font>
+                        </Button>
+                     <Button fx:id="keyZ" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="Z" />
+                     <Button fx:id="keyX" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="X" />
+                     <Button fx:id="keyC" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="C" />
+                     <Button fx:id="keyV" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="V" />
+                     <Button fx:id="keyB" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="B" />
+                     <Button fx:id="keyN" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="N" />
+                     <Button fx:id="keyM" focusTraversable="false" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="M" />
+                        <Button fx:id="keyDel" mnemonicParsing="false" onAction="#pressKey" styleClass="key" text="DEL" />
+                  </children>
+                     <padding>
+                        <Insets top="4.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER" spacing="3.0">
+                     <padding>
+                        <Insets top="4.0" />
+                     </padding>
+                     <children>
+                        <Button fx:id="keyHint" mnemonicParsing="false" onAction="#displayHint" styleClass="key" text="HINT?">
+                           <font>
+                              <Font size="9.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </HBox>
+                  <Label id="hintLabel" fx:id="hintLabel" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" onKeyPressed="#physKeyPressed" onKeyTyped="#physKeyPressed" prefWidth="500.0" textAlignment="CENTER" textFill="WHITE">
+                     <font>
+                        <Font name="Century Schoolbook Bold" size="24.0" />
+                     </font>
+                     <padding>
+                        <Insets top="10.0" />
+                     </padding>
+                  </Label>
+               </children>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin>
+               <padding>
+                  <Insets bottom="10.0" />
+               </padding>
+            </VBox>
+         </children>
+      </VBox>
+      <MenuBar fx:id="menuBar" focusTraversable="false" prefHeight="26.0" prefWidth="600.0" visible="false" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+        <menus>
+            <Menu fx:id="vocabButton1" mnemonicParsing="false" text="Hint">
+               <items>
+                  <MenuItem mnemonicParsing="false" onAction="#displayHint" text="Get Hint" />
+               </items>
+            </Menu>
+            <Menu fx:id="lengthButton" mnemonicParsing="false" text="Change Length">
+              <items>
+                <MenuItem mnemonicParsing="false" onAction="#changeWordLength" text="Input Length" />
+              </items>
+            </Menu>
+            <Menu fx:id="uncommonWordsButton" mnemonicParsing="false" onAction="#viewUncommonWords" text="See Uncommon Words">
+              <items>
+                <MenuItem mnemonicParsing="false" text="See Words" />
+              </items>
+            </Menu>
+          <Menu fx:id="vocabButton" mnemonicParsing="false" text="Vocab">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#setVocabFile" text="Set Vocab File" />
+                  <MenuItem mnemonicParsing="false" onAction="#viewVocabFile" text="View Vocab File" />
+            </items>
+          </Menu>
+          <Menu fx:id="statsButton" mnemonicParsing="false" text="Stats">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#viewUserStats" text="View User Stats" />
+                  <MenuItem mnemonicParsing="false" onAction="#viewGlobalStats" text="View Global Stats" />
+            </items>
+          </Menu>
+          <Menu fx:id="seedButton" mnemonicParsing="false" text="Seed">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#setSeedWord" text="Set Seed Word">
+                     <graphic>
+                        <TextField fx:id="seedField" alignment="CENTER" promptText="Seed?" />
+                     </graphic></MenuItem>
+                  <MenuItem mnemonicParsing="false" onAction="#viewSeedWord" text="View Seed Word" />
+            </items>
+          </Menu>
+            <Menu fx:id="textTestButton" mnemonicParsing="false" text="Text Test">
+               <items>
+                  <MenuItem mnemonicParsing="false" onAction="#enterTestFile" text="Enter Test File" />
+                  <CheckMenuItem mnemonicParsing="false" onAction="#outputTestFile" text="Output Test File" />
+               </items>
+            </Menu>
+            <Menu fx:id="aiButton" mnemonicParsing="false" text="AI">
+               <items>
+                  <MenuItem mnemonicParsing="false" onAction="#playAIGame" text="Play AI Game" />
+               </items>
+            </Menu>
+        </menus>
+      </MenuBar>
+   </children>
+</AnchorPane>

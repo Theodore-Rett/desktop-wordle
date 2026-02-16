@@ -1,0 +1,44 @@
+.letterBox {
+    -fx-min-width: 0px;
+    -fx-min-height: 0px;
+    -fx-pref-width: 45px;
+    -fx-pref-height: 45px;
+    -fx-padding: 10px;
+    -fx-border-color: #5f5e5e;
+    -fx-border-width: 2px;
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+    -fx-alignment: center;
+    -fx-font-family: "Franklin Gothic Heavy";
+    -fx-font-weight: Bold;
+    -fx-focus-traversable: False;
+    -fx-border-radius: 0px;
+}
+
+.letterBox .text {
+    -fx-stroke: #818384;
+    -fx-stroke-width: 0.5px;
+}
+
+.key {
+    -fx-max-width: 40px;
+    -fx-max-height: 40px;
+    -fx-text-fill: white;
+    -fx-font-family: "Franklin Gothic Heavy";
+    -fx-font-weight: Bold;
+    /*-fx-border-radius: 6px;*/
+    -fx-background-color: #818384;
+    -fx-focus-traversable: false;
+}
+
+.menu-bar {
+    -fx-background-color: #818384;
+}
+
+.menu {
+    -fx-text-fill: white;
+}
+
+.window {
+    -fx-background-color: #121213;
+}
